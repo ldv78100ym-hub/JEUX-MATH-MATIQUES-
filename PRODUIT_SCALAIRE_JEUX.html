@@ -302,28 +302,13 @@
     
     <div id="feedback-area">En attente de votre réponse...</div>
     
-    <button id="copyright-btn">⚖️ Droits d'Auteur et Licence</button>
+    
 
 </div>
 
 <div id="emoji-display"></div>
 
-<div id="copyright-modal" class="modal">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        
-        <h3>⚖️ Droits d'Auteur et Licence</h3>
-        <p>Auteur : <strong>Yann Merdy</strong> (yann.merdy@gmail.com)<br>
-           Date : Novembre 2025</p>
-        <h4>Licence d'Utilisation Non Commerciale</h4>
-        <p>Ce code HTML/CSS/JavaScript ainsi que le contenu généré sont la propriété intellectuelle exclusive de l'auteur.</p>
-        <ul>
-            <li>✅ <strong>Utilisation Privée et Éducative :</strong> Vous êtes autorisé.e à utiliser, copier, modifier et distribuer ce code à des fins personnelles, éducatives et non lucratives.</li>
-            <li>🚫 <strong>Utilisation Commerciale :</strong> Toute utilisation commerciale ou professionnelle est strictement interdite sans accord écrit.</li>
-            <li>✍️ <strong>Attribution :</strong> Toute reproduction doit conserver la mention de l'auteur original.</li>
-        </ul>
-        </div>
-</div>
+
 
 <script>
     // --- UTILITAIRES MATHÉMATIQUES ---
@@ -589,12 +574,7 @@
         document.getElementById('submit-btn').addEventListener('click', checkAnswer);
         document.getElementById('next-btn').addEventListener('click', nextStep);
         
-        const modal = document.getElementById('copyright-modal');
-        const btn = document.getElementById('copyright-btn');
-        const span = document.getElementsByClassName("close-btn")[0];
-        btn.onclick = () => modal.style.display = "block";
-        span.onclick = () => modal.style.display = "none";
-        window.onclick = (event) => { if (event.target == modal) modal.style.display = "none"; }
+        
     }
     
     // Fonction gérant l'affichage de l'émoticône et l'animation (SUPERPOSITION)
