@@ -270,14 +270,8 @@
     
     <div id="feedback-area"></div>
 
-    <button onclick="toggleCredits()" class="btn-credits">© Crédits & Droits</button>
-    <div id="credits-area" class="credits-box">
-        <h3>Droits d'Auteur et Source</h3>
-        <p><strong>Auteur du problème :</strong> Yann Merdy</p>
-        <p><strong>Droits d'Auteur et Utilisation :</strong></p>
-        <p>Ce contenu, y compris l'énoncé, les solutions et le code interactif, est protégé par les droits d'auteur. <strong>Toute utilisation à des fins commerciales, y compris la revente, la distribution ou l'intégration dans des produits commerciaux, est strictement interdite sans autorisation écrite explicite de l'auteur.</strong></p>
-        <p>L'utilisation est limitée à des fins éducatives et personnelles non commerciales.</p>
-    </div>
+    
+    
 </div>
 
 <div class="levelup-overlay" id="levelup-modal">
@@ -290,17 +284,7 @@
 </div>
 
 <script>
-    // --- FONCTION CREDITS ---
-    function toggleCredits() {
-        const area = document.getElementById('credits-area');
-        if (area.style.display === 'block') {
-            area.style.display = 'none';
-        } else {
-            area.style.display = 'block';
-            // Scroll léger pour afficher le texte si nécessaire
-            area.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
-    }
+    
 
     // --- MOTEUR DE JEU ---
     const GAME = { tier: 1, score: 0, required: 3, attempts: 0 };
